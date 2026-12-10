@@ -139,6 +139,15 @@ $Apps = @(
         FileName   = "openvpn-connect-3.8.0.4528_signed.msi"
         Type       = "Msi"
         SilentArgs = "/qn /norestart"
+    },
+    @{
+        Group      = "G3"
+        Name       = "Zoom"
+        SizeLabel  = "~173.5 MB"
+        FileId     = "1tP91_yOVnKG262iU554VRNilPuwKVXIm"
+        FileName   = "ZoomInstallerFull.exe"
+        Type       = "Exe"
+        SilentArgs = "/silent"
     }
 )
 
@@ -229,7 +238,7 @@ function Show-Menu {
     }
 
     Write-BoxBorder -Style DoubleMid -Color Cyan
-    Write-BoxText -Text "  [G1] Nhóm 1 (1-4)  │  [G2] Nhóm 2 (5-6)  │  [G3] Nhóm 3 (7-10)" -TextColor DarkYellow
+    Write-BoxText -Text "  [G1] Nhóm 1 (1-4)  │  [G2] Nhóm 2 (5-6)  │  [G3] Nhóm 3 (7-11)" -TextColor DarkYellow
     Write-BoxText -Text "  [A]  Cài TẤT CẢ    │  [0]  Thoát chương trình" -TextColor Green
     Write-BoxBorder -Style Bottom -Color Cyan
     Write-Host "  Hướng dẫn: Nhập 1 số (1), nhiều số (1,3,6), khoảng (1-4), hoặc G1/G2/G3/A" -ForegroundColor DarkGray
